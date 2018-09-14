@@ -2,6 +2,7 @@ Release notes for package versions.
 
 <img src="https://raw.githubusercontent.com/Intelliabb/XamarinControls/master/XamarinControlsLogo.png" width="128" height="128"/>
 
+NuGet Package: https://www.nuget.org/packages/IntelliAbb.Xamarin.Controls
 
 # 1.0.95-pre
 * Fixed LayoutOptions to keep drawings centered.
