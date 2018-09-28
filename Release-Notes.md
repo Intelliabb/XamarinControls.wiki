@@ -4,6 +4,9 @@ Release notes for package versions.
 
 NuGet Package: https://www.nuget.org/packages/IntelliAbb.Xamarin.Controls
 
+# 1.0.112-pre
+* Added native design option.
+
 # 1.0.95-pre
 * Fixed LayoutOptions to keep drawings centered.
 * Adjusted padding.
