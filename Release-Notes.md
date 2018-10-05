@@ -1,5 +1,3 @@
-# Release Notes
-
 <img src="https://raw.githubusercontent.com/Intelliabb/XamarinControls/master/XamarinControlsLogo.png" width="128" height="128"/>
 
 NuGet Package: https://www.nuget.org/packages/IntelliAbb.Xamarin.Controls
