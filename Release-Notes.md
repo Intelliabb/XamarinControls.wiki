@@ -2,6 +2,9 @@
 
 NuGet Package: https://www.nuget.org/packages/IntelliAbb.Xamarin.Controls
 
+# 1.0.121-pre
+* Added CardView
+
 # 1.0.115-pre
 * Default Shapes (Circle for iOS, Rectangle for Android and UWP).
 * Enhanced responsiveness on Android.
