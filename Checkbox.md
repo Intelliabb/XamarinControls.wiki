@@ -1,5 +1,3 @@
-# Checkbox
-
 iOS | Android | UWP
 ---|---|---
 <img src="https://github.com/Intelliabb/XamarinControls/blob/master/media/ios_checkbox_native.gif"> |<img src="https://github.com/Intelliabb/XamarinControls/blob/master/media/droid_checkbox_native.gif">|<img src="https://github.com/Intelliabb/XamarinControls/blob/master/media/uwp_checked.png">
