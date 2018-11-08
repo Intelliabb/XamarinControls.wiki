@@ -1,6 +1,6 @@
 iOS | Android | UWP
 ---|---|---
-<img src="https://github.com/Intelliabb/XamarinControls/blob/master/media/ios_checkbox_native.gif"> |<img src="https://github.com/Intelliabb/XamarinControls/blob/master/media/droid_checkbox_native.gif">|<img src="https://github.com/Intelliabb/XamarinControls/blob/master/media/uwp_checked.png">
+<img src="https://github.com/Intelliabb/XamarinControls/blob/master/media/card_ios.png"> |<img src="https://github.com/Intelliabb/XamarinControls/blob/master/media/card_android.png">| Coming soon>
 
 ## API Reference
 `IntelliAbb.Xamarin.Controls.CardView` extends `Xamarin.Forms.Frame` and has the following additional bindable properties and events,
