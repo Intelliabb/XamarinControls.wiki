@@ -26,7 +26,6 @@ use the control,
     <Label Text="Card with title only" />
 </ia:CardView>
 
-
 <ia:CardView>
     <Label Text="Content only card" />
 </ia:CardView>
