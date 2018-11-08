@@ -7,8 +7,8 @@ iOS | Android | UWP
 ### Bindable Properties
 Property | Description
 ---|---
-Icon | Sets the checkbox design as `Design.Unified` or `Design.Native` view. (shown above)
-Title | `Xamarin.Forms.Color` of the check-mark
+Icon | Sets the icon for the card. _Optional_
+Title | Sets the title of the card. _Optional_
 
 ## Usage
 ### XAML
