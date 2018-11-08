@@ -1,6 +1,6 @@
 iOS | Android | UWP
 ---|---|---
-<img src="https://github.com/Intelliabb/XamarinControls/blob/master/media/card_ios.png"> |<img src="https://github.com/Intelliabb/XamarinControls/blob/master/media/card_android.png">| Coming soon>
+<img src="https://github.com/Intelliabb/XamarinControls/blob/master/media/card_ios.png" width="500"> |<img src="https://github.com/Intelliabb/XamarinControls/blob/master/media/card_android.png" width="500">| Coming soon
 
 ## API Reference
 `IntelliAbb.Xamarin.Controls.CardView` extends `Xamarin.Forms.Frame` and has the following additional bindable properties and events,
