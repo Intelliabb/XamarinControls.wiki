@@ -3,7 +3,7 @@ iOS | Android | UWP
 <img src="https://github.com/Intelliabb/XamarinControls/blob/master/media/ios_checkbox_native.gif"> |<img src="https://github.com/Intelliabb/XamarinControls/blob/master/media/droid_checkbox_native.gif">|<img src="https://github.com/Intelliabb/XamarinControls/blob/master/media/uwp_checked.png">
 
 ## API Reference
-`IntelliAbb.Xamarin.Controls.Checkbox` extends `Xamarin.Forms.ContentView` and has the following additional bindable properties and events,
+`IntelliAbb.Xamarin.Controls.Checkbox` extends [Xamarin.Forms.ContentView](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.contentview?view=xamarin-forms) and has the following additional bindable properties and events,
 ### Bindable Properties
 Property | Description
 ---|---
