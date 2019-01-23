@@ -2,6 +2,9 @@
 
 NuGet Package: https://www.nuget.org/packages/IntelliAbb.Xamarin.Controls
 
+# 1.0.148
+* Added Keypad
+
 # 1.0.121-pre
 * Added CardView
 
